@@ -167,3 +167,12 @@ python server.py           # Runs on localhost:8080
 MIT — see [LICENSE](LICENSE).
 
 **Built with ❤️ by the team behind [Agency Swarm](https://github.com/VRSEN/agency-swarm)**
+
+
+## Compatibility
+Behavior differs across runtime versions.
+Check release notes before upgrading to new versions.
+## Contributing
+Compatibility fixes and feature PRs are appreciated.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
