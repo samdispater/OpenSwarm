@@ -176,3 +176,9 @@ Check release notes before upgrading to new versions.
 Compatibility fixes and feature PRs are appreciated.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+---
+Crafted with ❤️.
+If this project solves a problem for you, kindly leave a ⭐.
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
